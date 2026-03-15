@@ -1,5 +1,5 @@
 {
-  "name": "tab-exporter",
+  "name": "chrometabs",
   "version": "1.0.0",
   "description": "CLI tool to export all open Google Chrome tabs to a timestamped Markdown file",
   "author": "Alex Rios",

@@ -1,4 +1,4 @@
-# tab-exporter
+# chrometabs
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
@@ -13,8 +13,8 @@ Export all open Google Chrome tabs to a timestamped Markdown file — one comman
 ## Installation
 
 ```bash
-git clone https://github.com/alexrios/tab-exporter.git
-cd tab-exporter
+git clone https://github.com/alexrios/chrometabs.git
+cd chrometabs
 ```
 
 No install step needed — Bun runs TypeScript natively.
@@ -23,7 +23,7 @@ No install step needed — Bun runs TypeScript natively.
 
 ```bash
 bun run start
-# Exported 42 tabs to /path/to/tab-exporter/exports/tabs-2026-03-15-10-36.md
+# Exported 42 tabs to /path/to/chrometabs/exports/tabs-2026-03-15-10-36.md
 ```
 
 Output is written to `exports/` in the current directory. Override with:
